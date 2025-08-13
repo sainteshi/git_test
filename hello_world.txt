@@ -1,0 +1,3 @@
+git@github.com:sainteshi/git_test.git
+ssh into saint eshi repo
+first clone then cd into the directory before modification
